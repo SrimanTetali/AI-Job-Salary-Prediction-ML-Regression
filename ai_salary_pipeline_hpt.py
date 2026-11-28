@@ -1,23 +1,3 @@
-"""
-AI Job Salary Prediction - Regression Pipeline with Hyperparameter Tuning
-=========================================================================
-Same flow as iris_pipeline_hpt.py, but for the regression problem
-(target = salary_usd):
-
-    Load -> Clean -> Feature engineering -> Train/Test split
-         -> Optuna tuning (5-fold CV, MLflow tracking) for 9 regressors
-         -> Final fit -> Test evaluation -> Model comparison -> Save best model
-
-Models: Linear, Ridge, Lasso, ElasticNet, DecisionTree, RandomForest,
-        GradientBoosting, KNN, SVR
-
-pip install optuna optuna-integration[mlflow] mlflow scikit-learn pandas numpy matplotlib joblib cloudpickle
-
-Run:
-    python ai_salary_pipeline_hpt.py --data ai_job_dataset.csv
-    python ai_salary_pipeline_hpt.py --data ai_job_dataset.csv --trials 5   # quick test
-"""
-
 import os
 os.environ["LOKY_MAX_CPU_COUNT"] = "4"  # or 1
 
